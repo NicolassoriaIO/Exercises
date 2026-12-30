@@ -1,4 +1,4 @@
-El programa pide al usuario sus 5 notas, esas 5 notas se suman y dividen entre 5 ya que son 5 notas, luego de eso le muestra su promedio osea ya su nota final, y luego le dice si aprobo o reprobo, si su nota es mayor o igual a 75 aprueba y si no reprueba
+El programa pide al usuario sus 5 notas, esas 5 notas se suman y dividen entre 5 ya que son 5 notas, luego de eso le muestra su promedio o sea ya su nota final, y luego le dice si aprobo o reprobo, si su nota es mayor o igual a 75 aprueba y si no reprueba
 
 usar el objeto rl de readline y su metodo question para poder leer y la respuesta que ponga con el metodo question
 me falta aprender el concepto de await, async, como funcionan y en que caso usarlos.
