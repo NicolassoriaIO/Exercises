@@ -17,6 +17,6 @@ Ingrese la nota: 60
 55
 Reprobado
 
-tengo que estudiar mas sobre el bucle for, y pensar una solucion con un bucle while seguramente era mas corto el programa si lo hacia asi.
+tengo que estudiar mas sobre el bucle for, repasar cuándo usar for y cuándo while
 
 debo repasar mas los conceptos de await y for/while
